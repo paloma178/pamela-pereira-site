@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia gratuito: Menos briga, mais variedade no prato · Pâmela Pereira</title>
+<meta name="description" content="Guia gratuito sobre seletividade alimentar para famílias de crianças que comem pouca variedade. Por Pâmela Pereira, nutricionista infantil, CRN-10 6088.">
+<meta property="og:title" content="Menos briga, mais variedade no prato">
+<meta property="og:description" content="Guia gratuito para famílias de crianças seletivas, por Pâmela Pereira, nutricionista infantil.">
+<meta property="og:type" content="website">
+<!-- Quando o site tiver domínio próprio, troque o endereço abaixo -->
+<meta property="og:image" content="https://sprightly-rabanadas-fa89a7.netlify.app/assets/compartilhar-guia-20261126.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#F3FAF6">
+<!-- Rascunho: tire esta linha quando a Pâmela aprovar o guia e a página for divulgada -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/simbolo-simplificado.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="guia.css">
+</head>
+<body>
+
+<div class="aviso-teste" id="aviso-teste" hidden>
+  Modo de teste: as respostas não estão sendo salvas. Preencha <code>endpoint</code> em <code>config.js</code>.
+</div>
+
+<header class="topo"><div class="faixa-in">
+  <a class="marca" href="../" aria-label="Pâmela Pereira, nutricionista infantil, ir para o site">
+    <img src="../assets/simbolo-simplificado.svg" alt="" width="40" height="44">
+    <span class="t"><span class="n">Pâmela Pereira</span><span class="d">Nutricionista Infantil</span></span>
+  </a>
+</div></header>
+
+<main>
+  <!-- Passo 1: pedir o guia -->
+  <section class="abertura" id="passo-guia" aria-labelledby="titulo-guia"><div class="faixa-in abertura-in">
+    <div class="oferta">
+      <img class="capa" src="capa-guia.jpg" width="633" height="900" alt="Capa do guia Menos briga, mais variedade no prato">
+      <div class="texto-oferta">
+        <p class="selo">Guia gratuito em PDF</p>
+        <h1 id="titulo-guia">Menos briga, <span class="grifo">mais variedade</span> no prato</h1>
+        <p class="lead">Um guia de 18 páginas para entender a seletividade alimentar do seu filho e deixar as refeições mais leves, um passo de cada vez.</p>
+        <ul class="dentro">
+          <li>O que é esperado para cada idade e quando procurar ajuda</li>
+          <li>Oito atitudes que ajudam no dia a dia</li>
+          <li>Frases para trocar na hora da refeição</li>
+          <li>O Diário das peras, para imprimir e usar com a criança</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cartao" id="cartao">
+      <form id="form-guia" novalidate>
+        <h2>Receba o guia</h2>
+        <p class="apoio">Leva menos de 2 minutos. O guia aparece aqui na hora, pronto para baixar.</p>
+
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="120">
+          <p class="erro-campo" id="erro-nome" hidden>Escreva seu nome.</p>
+        </div>
+        <div class="campo">
+          <label for="email">Seu e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160">
+          <p class="erro-campo" id="erro-email" hidden>Confira o e-mail. É para ele que o link vai.</p>
+        </div>
+        <div class="campo">
+          <label for="whatsapp">WhatsApp <span class="opcional">(opcional)</span></label>
+          <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="(48) 99999-9999">
+        </div>
+        <div class="campo">
+          <label for="idade">Idade da criança</label>
+          <select id="idade" name="idade" required>
+            <option value="">Escolha</option>
+            <option>Menos de 2 anos</option>
+            <option>2 a 3 anos</option>
+            <option>4 a 6 anos</option>
+            <option>7 a 10 anos</option>
+            <option>Mais de 10 anos</option>
+          </select>
+          <p class="erro-campo" id="erro-idade" hidden>Escolha a idade.</p>
+        </div>
+        <fieldset class="campo">
+          <legend>O que mais preocupa você hoje? <span class="opcional">(opcional, marque quantas quiser)</span></legend>
+          <label class="opcao"><input type="checkbox" name="preocupacoes" value="Come poucos alimentos"> Come poucos alimentos</label>
+          <label class="opcao"><input type="checkbox" name="preocupacoes" value="Recusa tudo que é novo"> Recusa tudo que é novo</label>
+          <label class="opcao"><input type="checkbox" name="preocupacoes" value="Refeições com briga ou choro"> Refeições com briga ou choro</label>
+          <label class="opcao"><input type="checkbox" name="preocupacoes" value="Come pouco ou o peso preocupa"> Come pouco ou o peso preocupa</label>
+          <label class="opcao"><input type="checkbox" name="preocupacoes" value="Só come com tela"> Só come com tela</label>
+          <label class="opcao"><input type="checkbox" name="preocupacoes" value="Outra" id="preocupacao-outra-check"> Outra</label>
+          <input type="text" name="preocupacao_outra" id="preocupacao-outra" class="outro-texto" maxlength="300" aria-label="Qual outra preocupação?" placeholder="Qual?" hidden>
+        </fieldset>
+
+        <div class="consentimentos">
+          <label class="opcao">
+            <input type="checkbox" name="consentimento" id="consentimento" required>
+            <span>Sou mãe, pai ou responsável pela criança e concordo que a Pâmela use estes dados para me enviar o guia e entender melhor as necessidades das famílias, como explicado em “Como uso seus dados”.</span>
+          </label>
+          <p class="erro-campo" id="erro-consentimento" hidden>Para receber o guia, marque que concorda.</p>
+          <label class="opcao">
+            <input type="checkbox" name="aceita_conteudos" id="aceita-conteudos">
+            <span>Quero receber conteúdos da Pâmela por e-mail ou WhatsApp. Posso pedir para sair quando quiser.</span>
+          </label>
+        </div>
+
+        <!-- campo-isca contra robôs: pessoas não veem nem preenchem -->
+        <div class="isca" aria-hidden="true">
+          <label for="site">Deixe em branco</label>
+          <input id="site" name="site" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="botao" id="botao-guia">Receber o guia</button>
+        <p class="erro-envio" id="erro-envio" role="alert" hidden></p>
+
+        <details class="privacidade">
+          <summary>Como uso seus dados</summary>
+          <dl>
+            <dt>Quem cuida dos dados</dt><dd>Pâmela Pereira, nutricionista, CRN-10 6088.</dd>
+            <dt>O que eu guardo</dt><dd>Só o que você preencher aqui e, se quiser responder, o questionário.</dd>
+            <dt>Para quê</dt><dd>Enviar o guia, entender as necessidades das famílias para melhorar meu trabalho e, só se você marcar a segunda caixa, mandar conteúdos.</dd>
+            <dt>Onde fica</dt><dd>Numa planilha privada no Google Drive, que só eu acesso. Não vendo nem compartilho seus dados.</dd>
+            <dt>Por quanto tempo</dt><dd>Por até 2 anos, ou até você pedir para apagar.</dd>
+            <dt>Seus direitos</dt><dd>Você pode pedir para ver, corrigir ou apagar seus dados a qualquer momento<span data-contato-email>, pelo e-mail <a data-email-link></a></span>.</dd>
+          </dl>
+        </details>
+      </form>
+
+      <div class="pronto" id="pronto" hidden tabindex="-1">
+        <h2>Seu guia está pronto</h2>
+        <a class="botao" id="baixar" download target="_blank" rel="noopener">Baixar o guia (PDF)</a>
+        <p class="apoio" id="pronto-email"></p>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Convite para o questionário -->
+  <section class="convite" id="convite" hidden aria-labelledby="titulo-convite">
+    <h2 id="titulo-convite">Quer me ajudar a entender sua família?</h2>
+    <p>A alimentação infantil nem sempre acontece como imaginamos. Para algumas famílias, as refeições acabam se tornando momentos de preocupação, insegurança e desgaste.</p>
+    <p>Quero conhecer um pouco da sua realidade, entender os desafios que vocês enfrentam e saber o que você gostaria de transformar na alimentação do seu filho. Este é um espaço de escuta, sem julgamentos. Não existem respostas certas ou erradas.</p>
+    <p class="apoio">São 7 partes curtas, uns 15 minutos. Você responde só o que quiser.</p>
+    <button type="button" class="botao botao-claro" id="abrir-questionario">Responder o questionário</button>
+  </section>
+
+  <!-- Passo 2: questionário -->
+  <section class="questionario" id="questionario" hidden aria-labelledby="titulo-questionario">
+    <h2 id="titulo-questionario" class="sr-only">Questionário sobre a alimentação do seu filho</h2>
+    <div class="progresso" id="progresso" aria-live="polite">
+      <div class="barra"><span id="barra"></span></div>
+      <p id="progresso-texto"></p>
+    </div>
+    <form id="form-questionario" novalidate>
+      <div id="telas"></div>
+      <div class="navegacao">
+        <button type="button" class="botao-texto" id="voltar">Voltar</button>
+        <button type="button" class="botao" id="continuar">Continuar</button>
+        <button type="submit" class="botao" id="enviar-questionario" hidden>Enviar respostas</button>
+      </div>
+      <p class="erro-envio" id="erro-questionario" role="alert" hidden></p>
+    </form>
+  </section>
+
+  <!-- Fim -->
+  <section class="obrigada" id="obrigada" hidden tabindex="-1" aria-labelledby="titulo-obrigada">
+    <h2 id="titulo-obrigada">Respostas enviadas</h2>
+    <p>Muito obrigada por compartilhar um pouco da história de vocês comigo. Sei que falar sobre as dificuldades alimentares pode trazer sentimentos e lembranças importantes. Sua experiência merece ser acolhida com respeito e sem julgamentos. Agradeço pela confiança e pelo tempo dedicado a este questionário.</p>
+    <p class="assinatura">Pâmela</p>
+    <p data-contato-whatsapp hidden><a class="botao" data-whatsapp-link>Conversar com a Pâmela no WhatsApp</a></p>
+    <p class="apoio"><a data-pdf-link download target="_blank" rel="noopener">Baixar o guia de novo</a></p>
+  </section>
+
+  <section class="obrigada" id="sem-consentimento" hidden tabindex="-1">
+    <h2>Tudo bem</h2>
+    <p>Obrigada por baixar o guia. Espero que ele ajude nas refeições da sua casa.</p>
+    <p class="apoio"><a data-pdf-link download target="_blank" rel="noopener">Baixar o guia de novo</a></p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Pâmela Pereira, nutricionista infantil, CRN-10 6088</p>
+  <p class="apoio">Este guia tem caráter educativo e não substitui a avaliação individual de um nutricionista ou médico.</p>
+</footer>
+
+<script src="../config.js"></script>
+<script src="config.js"></script>
+<script src="perguntas.js"></script>
+<script src="guia.js"></script>
+</body>
+</html>

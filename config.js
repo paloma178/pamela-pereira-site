@@ -1,0 +1,9 @@
+/*
+  Contatos da Pâmela, usados no site inteiro (página inicial e página do guia).
+  Enquanto o WhatsApp estiver vazio, os botões de WhatsApp levam para o guia gratuito.
+*/
+window.SITE_CONFIG = {
+  whatsapp: '',   // só números, com 55 e DDD, ex.: '5548999999999'
+  instagram: '',  // sem @, ex.: 'pamelapereira.nutri'
+  email: ''       // ex.: 'contato@pamelapereira.com.br'
+};
