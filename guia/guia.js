@@ -148,7 +148,7 @@
 
   function ajustaTextosDireto() {
     document.querySelectorAll('[data-pdf-link]').forEach(function (a) { a.textContent = 'Baixar o guia gratuito'; });
-    $('sem-consentimento').querySelector('p').textContent = 'Obrigada pela visita. Se quiser, o guia gratuito da Pâmela está aqui embaixo.';
+    $('sem-consentimento').querySelector('p').textContent = 'Obrigada pela visita. Se quiser, o guia gratuito da Nutri Pâmela está aqui embaixo.';
   }
 
   function montaQuestionario() {
@@ -167,7 +167,7 @@
       '<p class="erro-campo" id="erro-consentimento-q" hidden>Escolha uma opção para continuar.</p></fieldset></div>';
     if (direto && !guardado.lead) {
       var contato = el('div', 'contato-q');
-      contato.innerHTML = '<p>Se quiser que a Pâmela retorne o contato, deixe seu nome e um jeito de falar com você. É opcional.</p>';
+      contato.innerHTML = '<p>Se quiser que a Nutri Pâmela retorne o contato, deixe seu nome e um jeito de falar com você. É opcional.</p>';
       [{ id: 'contato_nome', tipo: 'texto', texto: 'Seu nome' },
        { id: 'contato_email', tipo: 'texto', texto: 'Seu e-mail' },
        { id: 'contato_whatsapp', tipo: 'texto', texto: 'Seu WhatsApp (com DDD)' }

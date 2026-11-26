@@ -38,7 +38,7 @@
   var caixas = [].slice.call(quiz.querySelectorAll('input[type=checkbox]'));
   if (!zap) {
     document.getElementById('teste-explica').textContent =
-      'Marque o que acontece na sua casa. Em seguida, baixe o guia gratuito da Pâmela sobre seletividade alimentar.';
+      'Marque o que acontece na sua casa. Em seguida, baixe o guia gratuito da Nutri Pâmela sobre seletividade alimentar.';
   }
 
   function atualiza() {
