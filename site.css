@@ -121,6 +121,11 @@ ul,ol{list-style:none;margin:0;padding:0}
 .faq details p{font-size:13.5px;color:var(--suave);padding:0 0 14px;line-height:1.5}
 
 /* ---------- chamada final e rodapé ---------- */
+.conte{background:var(--creme)}
+.conte-in{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.conte h2{margin-top:6px}
+.conte p:not(.tag){margin-top:10px;max-width:560px;color:var(--tinta)}
+.conte .btn{flex:none}
 .end{background:var(--verde);color:#fff}
 .end .in{display:flex;align-items:center;gap:28px;padding-top:34px;padding-bottom:34px}
 .end img{width:110px;flex:none}
@@ -182,6 +187,7 @@ ul,ol{list-style:none;margin:0;padding:0}
   .steps{grid-template-columns:1fr;gap:10px}
   .cb{min-height:0}
   .faq{grid-template-columns:1fr;gap:12px}
+  .conte-in{flex-direction:column;align-items:flex-start;gap:18px}
   .end .in{flex-direction:column;text-align:center;gap:16px}
   .end img{width:90px}
   .end h2{font-size:24px}
