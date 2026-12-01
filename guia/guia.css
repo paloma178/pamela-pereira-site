@@ -124,6 +124,14 @@ input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--erro)}
 .obrigada{text-align:left}
 .obrigada .assinatura{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;color:var(--verde);font-size:1.3rem;margin-top:-.2em}
 .obrigada .botao{width:auto;margin-top:8px}
+/* guia entregue no fim do questionário */
+.presente{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start;background:var(--pessego-claro);border-radius:14px;padding:18px;margin:22px 0 18px}
+.presente img{width:96px;height:auto;border-radius:6px;box-shadow:0 6px 14px rgba(47,59,54,.15)}
+.presente h3{margin:0 0 .3em}
+.presente p{margin:0 0 .4em;font-size:.95rem}
+.obrigada .presente .botao{grid-column:1/-1;margin-top:0;white-space:nowrap}
+@media (min-width:880px){ .obrigada .presente .botao{grid-column:2;justify-self:start} }
+.aviso-guia{font-weight:700;padding-left:12px;border-left:3px solid var(--amarelo)}
 
 .rodape{text-align:center;padding:36px 20px 44px;font-size:.88rem;border-top:1px solid var(--menta);margin-top:24px}
 .rodape p{margin:0 0 .3em}

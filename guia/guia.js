@@ -33,6 +33,7 @@
     document.querySelectorAll('[data-contato-whatsapp]').forEach(function (el) { el.hidden = false; });
   }
   $('baixar').href = cfg.pdf;
+  $('baixar-presente').href = cfg.pdf;
   document.querySelectorAll('[data-pdf-link]').forEach(function (a) { a.href = cfg.pdf; });
 
   // Os dados ficam só nesta aba (sessionStorage): se a página recarregar, nada se perde,
@@ -147,8 +148,16 @@
   });
 
   function ajustaTextosDireto() {
-    document.querySelectorAll('[data-pdf-link]').forEach(function (a) { a.textContent = 'Baixar o guia gratuito'; });
-    $('sem-consentimento').querySelector('p').textContent = 'Obrigada pela visita. Se quiser, o guia gratuito da Nutri Pâmela está aqui embaixo.';
+    $('sem-consentimento').querySelector('[data-pdf-link]').textContent = 'Baixar o guia (PDF)';
+    $('sem-consentimento').querySelector('p').textContent = 'Obrigada pela visita. Se quiser, o guia da Nutri Pâmela está aqui embaixo.';
+  }
+
+  // Fim do questionário: quem ainda não baixou o guia recebe o guia aqui; quem já baixou vê "baixar de novo".
+  function mostraObrigada() {
+    var jaBaixou = !!guardado.lead;
+    $('presente').hidden = jaBaixou;
+    $('baixar-de-novo').hidden = !jaBaixou;
+    $('obrigada').hidden = false;
   }
 
   function montaQuestionario() {
@@ -159,6 +168,7 @@
     t0.innerHTML =
       '<h3>Vamos conversar sobre a alimentação do seu filho?</h3>' +
       '<p>Responda com tranquilidade e compartilhe apenas aquilo com que se sentir confortável. Nenhuma pergunta é obrigatória. Sua experiência importa!</p>' +
+      (direto && !guardado.lead ? '<p class="aviso-guia">No final, você recebe o guia “Menos brigas, mais variedade no prato” para baixar.</p>' : '') +
       '<div class="consentimento-q">' +
       '<p>As respostas serão utilizadas para compreender as necessidades e os desafios das famílias em relação à alimentação infantil e para orientar a melhoria da comunicação e dos serviços oferecidos. Evite incluir informações que identifiquem a criança além do necessário. As respostas serão tratadas com confidencialidade e não serão divulgadas individualmente.</p>' +
       '<fieldset class="pergunta" style="margin:0"><legend>Li as informações acima e concordo voluntariamente em responder a este questionário.</legend>' +
@@ -293,7 +303,7 @@
     envia(dados).then(function () {
       guardado.questionarioEnviado = true; guardado.respostas = null; salvaSessao();
       esconde('questionario');
-      $('obrigada').hidden = false; $('obrigada').focus();
+      mostraObrigada(); $('obrigada').focus();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }).catch(function (erro) {
       console.error('[guia] questionário falhou', erro);
@@ -385,7 +395,7 @@
   if (guardado.lead) mostraPronto(guardado.lead, guardado.lead.emailFalhou, true);
   if (guardado.questionarioEnviado) esconde('convite');
   if (direto) {
-    if (guardado.questionarioEnviado) { esconde('passo-guia'); $('obrigada').hidden = false; }
+    if (guardado.questionarioEnviado) { esconde('passo-guia'); mostraObrigada(); }
     else abreQuestionario();
   }
 

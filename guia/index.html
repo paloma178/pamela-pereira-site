@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guia gratuito: Menos brigas, mais variedade no prato · Nutri Pâmela Pereira</title>
-<meta name="description" content="Guia gratuito sobre seletividade alimentar para famílias de crianças que comem pouca variedade. Por Nutri Pâmela Pereira, nutricionista infantil, CRN-10 6088.">
+<title>Guia de seletividade: Menos brigas, mais variedade no prato · Nutri Pâmela Pereira</title>
+<meta name="description" content="Guia sobre seletividade alimentar para famílias de crianças que comem pouca variedade. Por Nutri Pâmela Pereira, nutricionista infantil, CRN-10 6088.">
 <meta property="og:title" content="Menos brigas, mais variedade no prato">
-<meta property="og:description" content="Guia gratuito para famílias de crianças seletivas, por Nutri Pâmela Pereira, nutricionista infantil.">
+<meta property="og:description" content="Guia sobre seletividade alimentar para famílias, por Nutri Pâmela Pereira, nutricionista infantil.">
 <meta property="og:type" content="website">
 <!-- Quando o site tiver domínio próprio, troque o endereço abaixo -->
-<meta property="og:image" content="https://pamelapereira.com.br/assets/compartilhar-guia-20261127.jpg">
+<meta property="og:image" content="https://pamelapereira.com.br/assets/compartilhar-guia-20261201.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#F3FAF6">
@@ -40,7 +40,7 @@
     <div class="oferta">
       <img class="capa" src="capa-guia.jpg" width="633" height="900" alt="Capa do guia Menos brigas, mais variedade no prato">
       <div class="texto-oferta">
-        <p class="selo">Guia gratuito em PDF</p>
+        <p class="selo">Guia de seletividade em PDF</p>
         <h1 id="titulo-guia">Menos brigas, <span class="grifo">mais variedade</span> no prato</h1>
         <p class="lead">Um guia de 18 páginas para entender a seletividade alimentar do seu filho e deixar as refeições mais leves, um passo de cada vez.</p>
         <ul class="dentro">
@@ -168,8 +168,17 @@
     <h2 id="titulo-obrigada">Respostas enviadas</h2>
     <p>Muito obrigada por compartilhar um pouco da história de vocês comigo. Sei que falar sobre as dificuldades alimentares pode trazer sentimentos e lembranças importantes. Sua experiência merece ser acolhida com respeito e sem julgamentos. Agradeço pela confiança e pelo tempo dedicado a este questionário.</p>
     <p class="assinatura">Nutri Pâmela</p>
+    <!-- Quem chega pelo questionário (sem ter baixado o guia antes) recebe o guia aqui -->
+    <div class="presente" id="presente" hidden>
+      <img src="capa-guia.jpg" width="633" height="900" alt="">
+      <div>
+        <h3>Seu guia está pronto</h3>
+        <p>“Menos brigas, mais variedade no prato”: 18 páginas para entender a seletividade do seu filho e deixar as refeições mais leves, um passo de cada vez.</p>
+      </div>
+      <a class="botao" id="baixar-presente" download target="_blank" rel="noopener">Baixar o guia (PDF)</a>
+    </div>
     <p data-contato-whatsapp hidden><a class="botao" data-whatsapp-link>Conversar com a Nutri Pâmela no WhatsApp</a></p>
-    <p class="apoio"><a data-pdf-link download target="_blank" rel="noopener">Baixar o guia de novo</a></p>
+    <p class="apoio" id="baixar-de-novo"><a data-pdf-link download target="_blank" rel="noopener">Baixar o guia de novo</a></p>
   </section>
 
   <section class="obrigada" id="sem-consentimento" hidden tabindex="-1">

@@ -1,6 +1,6 @@
 /*
   Contatos da Pâmela, usados no site inteiro (página inicial e página do guia).
-  Enquanto o WhatsApp estiver vazio, os botões de WhatsApp levam para o guia gratuito.
+  Enquanto o WhatsApp estiver vazio, os botões de WhatsApp levam para o guia de seletividade.
 */
 window.SITE_CONFIG = {
   whatsapp: '',   // só números, com 55 e DDD, ex.: '5548999999999'
