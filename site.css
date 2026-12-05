@@ -109,9 +109,6 @@ ul,ol{list-style:none;margin:0;padding:0}
 .cb .n{display:block;font:800 40px 'Bricolage Grotesque',sans-serif;line-height:1}
 .cb h3{font-size:18px;margin-top:12px}
 .cb p{font-size:13.5px;color:var(--suave);margin:6px 0 0;line-height:1.45}
-.pills{margin-top:22px}
-.pills span{display:inline-block;border:1px solid #9CD3B5;color:var(--verde);border-radius:999px;padding:7px 14px;font-size:13px;margin:10px 8px 0 0;background:#fff}
-.pills span.tag{color:var(--terracota);font-size:10.5px;padding:8px 14px}
 
 /* ---------- dúvidas ---------- */
 .faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:40px}
@@ -171,8 +168,6 @@ ul,ol{list-style:none;margin:0;padding:0}
 .citacao figcaption{margin-top:14px;font-size:14px;font-weight:500;color:var(--terracota)}
 .historia-sub{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:19px;color:var(--verde);margin:26px 0 8px;padding-top:20px;border-top:1px solid var(--menta);letter-spacing:-.01em}
 
-/* ---------- como funciona: nota ---------- */
-.nota-como{margin-top:18px;font-size:14px;color:var(--suave);max-width:640px}
 /* "Leia mais" nos passos: o texto completo fica escondido até a pessoa pedir */
 .cb .mais p{margin-top:8px}
 .leia-mais{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:2px 0;background:none;border:0;font:700 13px 'DM Sans',sans-serif;color:var(--verde);cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
