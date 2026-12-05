@@ -61,6 +61,23 @@
   quiz.addEventListener('submit', function (e) { e.preventDefault(); });
   atualiza();
 
+  // Como funciona: o detalhe de cada passo abre no "Leia mais"
+  document.querySelectorAll('.cb .mais').forEach(function (mais) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'leia-mais';
+    b.setAttribute('aria-controls', mais.id);
+    b.setAttribute('aria-expanded', 'false');
+    b.textContent = 'Leia mais';
+    mais.hidden = true;
+    mais.parentNode.insertBefore(b, mais.nextSibling);
+    b.addEventListener('click', function () {
+      var abrir = mais.hidden;
+      mais.hidden = !abrir;
+      b.setAttribute('aria-expanded', String(abrir));
+      b.textContent = abrir ? 'Ler menos' : 'Leia mais';
+    });
+  });
+
   // Logo: "NUTRICIONISTA INFANTIL" espaçado até terminar junto com o nome
   function ajustaMarca() {
     document.querySelectorAll('.marca .t').forEach(function (t) {
