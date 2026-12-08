@@ -11,7 +11,7 @@
   // (e os que só fazem sentido com WhatsApp somem).
   document.querySelectorAll('[data-contato]').forEach(function (a) {
     if (zap) {
-      a.href = linkZap('Oi, Pâmela! Vi seu site e queria conversar sobre a alimentação do meu filho.');
+      a.href = linkZap('Oi, Nutri! Vi seu site e queria conversar sobre a alimentação do meu filho.');
       a.target = '_blank'; a.rel = 'noopener';
       if (a.hasAttribute('data-so-whatsapp')) a.hidden = false;
     } else if (a.hasAttribute('data-so-whatsapp')) {
@@ -50,7 +50,7 @@
     else resultado.innerHTML = '<b>' + n + ' de 5:</b> vale uma conversa com uma nutricionista infantil.';
 
     if (zap) {
-      var texto = 'Oi, Pâmela! Fiz o teste no seu site.' +
+      var texto = 'Oi, Nutri! Fiz o teste no seu site.' +
         (n ? ' Na minha casa:\n' + marcadas.map(function (c) { return '• ' + c.value; }).join('\n') : '') +
         '\nQueria conversar sobre a alimentação do meu filho.';
       botao.href = linkZap(texto); botao.target = '_blank'; botao.rel = 'noopener';

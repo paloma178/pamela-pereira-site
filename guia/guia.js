@@ -28,7 +28,7 @@
   }
   if (cfg.whatsapp) {
     document.querySelectorAll('[data-whatsapp-link]').forEach(function (a) {
-      a.href = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('Oi, Pâmela! Baixei o guia e respondi o questionário. Queria conversar sobre a alimentação do meu filho.');
+      a.href = 'https://wa.me/' + cfg.whatsapp + '?text=' + encodeURIComponent('Oi, Nutri! Baixei o guia e respondi o questionário. Queria conversar sobre a alimentação do meu filho.');
     });
     document.querySelectorAll('[data-contato-whatsapp]').forEach(function (el) { el.hidden = false; });
   }
