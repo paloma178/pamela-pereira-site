@@ -76,6 +76,7 @@
       document.getElementById('quiz-guia').hidden = false;
     }
 
+    if (window.ppEvento) window.ppEvento('teste_concluido', { nivel: c.tag, respostas_sim: n });
     form.hidden = true;
     res.hidden = false;
     document.getElementById('teste').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -90,10 +91,6 @@
     form.hidden = false;
     document.getElementById('teste').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
-  if (!zap) {
-    document.getElementById('teste-explica').textContent =
-      'Responda SIM ou NÃO para cada frase. Leva 1 minuto. No fim, você vê o resultado e pode baixar o guia de seletividade da Nutri Pâmela.';
-  }
   atualiza();
 
 })();

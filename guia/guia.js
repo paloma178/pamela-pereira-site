@@ -82,6 +82,7 @@
     envia(dados).then(function () {
       var lead = { id: dados.id, nome: dados.nome, email: dados.email };
       guardado.lead = lead; salvaSessao();
+      if (window.ppEvento) window.ppEvento('guia_pedido');
       mostraPronto(lead, false);
     }).catch(function (erro) {
       tentativas++;
@@ -302,6 +303,7 @@
     $('erro-questionario').hidden = true;
     envia(dados).then(function () {
       guardado.questionarioEnviado = true; guardado.respostas = null; salvaSessao();
+      if (window.ppEvento) window.ppEvento('questionario_enviado');
       esconde('questionario');
       mostraObrigada(); $('obrigada').focus();
       window.scrollTo({ top: 0, behavior: 'smooth' });
