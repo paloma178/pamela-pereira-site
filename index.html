@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Caveat:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=20261208b">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -48,7 +48,7 @@
       <p class="sub">Cada alimento novo é uma conquista.</p>
       <p class="sm">Ajudo famílias de crianças com seletividade alimentar e transtornos do neurodesenvolvimento, como TEA e TDAH, a ampliar o repertório alimentar dos filhos, com um cuidado individualizado, lúdico e respeitoso.</p>
       <div class="acoes">
-        <a class="btn" href="#teste">Fazer o teste de 1 minuto ↓</a>
+        <a class="btn" href="teste/">Fazer o teste de 1 minuto</a>
         <a class="alt" data-contato data-so-whatsapp href="#">ou fale no WhatsApp</a>
       </div>
     </div>
@@ -79,26 +79,22 @@
   </section>
 
   <section class="band verde" id="teste" aria-labelledby="t-teste">
-    <div class="in quiz">
-      <div>
+    <div class="in quiz quiz-chamada">
+      <div class="quiz-intro">
         <p class="tag amarela">Teste rápido</p>
-        <h2 id="t-teste">Descubra em 1 minuto se vale procurar ajuda</h2>
-        <p class="sm clara" id="teste-explica">Marque o que acontece na sua casa. As respostas vão direto para o WhatsApp da Nutri Pâmela, e a conversa já começa com o contexto da sua família.</p>
+        <h2 id="t-teste">Seletividade alimentar ou coisa da idade?</h2>
+        <p class="sm clara">São 10 frases de SIM ou NÃO. Em 1 minuto, você vê o resultado e os primeiros passos para fazer em casa, e pode mandar tudo para o WhatsApp da Nutri Pâmela.</p>
       </div>
-      <form class="qcard" id="quiz">
-        <fieldset>
-          <legend>É só uma fase ou é seletividade?</legend>
-          <label class="q"><input type="checkbox" value="Come poucos alimentos diferentes"> Come poucos alimentos diferentes</label>
-          <label class="q"><input type="checkbox" value="Recusa grupos inteiros, como frutas ou carnes"> Recusa grupos inteiros, como frutas ou carnes</label>
-          <label class="q"><input type="checkbox" value="Engasga ou vomita com texturas novas"> Engasga ou vomita com texturas novas</label>
-          <label class="q"><input type="checkbox" value="As refeições duram muito e viram briga"> As refeições duram muito e viram briga</label>
-          <label class="q"><input type="checkbox" value="Já tentou de tudo e nada mudou"> Já tentou de tudo e nada mudou</label>
-        </fieldset>
-        <div class="bar" aria-hidden="true"><i id="quiz-barra"></i></div>
-        <p class="sm resultado" id="quiz-resultado" aria-live="polite">Marque o que acontece na sua casa.</p>
-        <a class="btn y bloco" id="quiz-botao" href="guia/">Baixar o guia de seletividade</a>
-        <p class="nota">O teste não é um diagnóstico. Ele só ajuda a decidir se vale conversar.</p>
-      </form>
+      <a class="qcard previa" href="teste/">
+        <span class="qtitulo">Será que meu filho tem seletividade alimentar ou é só coisa da idade?</span>
+        <ol class="perguntas" aria-hidden="true">
+          <li class="pq"><p><span class="n">1</span><span class="t">Meu filho recusa experimentar novos alimentos com frequência.</span></p><div class="sn"><span>Sim</span><span>Não</span></div></li>
+          <li class="pq"><p><span class="n">2</span><span class="t">Aceita apenas uma lista limitada de alimentos (sempre os mesmos).</span></p><div class="sn"><span>Sim</span><span>Não</span></div></li>
+          <li class="pq"><p><span class="n">3</span><span class="t">Rejeita alimentos por causa da cor, da textura ou do cheiro.</span></p><div class="sn"><span>Sim</span><span>Não</span></div></li>
+        </ol>
+        <span class="btn y bloco">Fazer o teste de 1 minuto</span>
+        <span class="nota">O teste não é um diagnóstico. Ele só ajuda a decidir se vale conversar.</span>
+      </a>
     </div>
   </section>
 
@@ -211,6 +207,6 @@
 <a class="zap-fixo" data-contato data-so-whatsapp href="#" hidden>WhatsApp</a>
 
 <script src="config.js"></script>
-<script src="site.js"></script>
+<script src="site.js?v=20261208b"></script>
 </body>
 </html>

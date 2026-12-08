@@ -30,37 +30,6 @@
     em.href = 'mailto:' + cfg.email; em.hidden = false;
   }
 
-  // Teste rápido
-  var quiz = document.getElementById('quiz');
-  var barra = document.getElementById('quiz-barra');
-  var resultado = document.getElementById('quiz-resultado');
-  var botao = document.getElementById('quiz-botao');
-  var caixas = [].slice.call(quiz.querySelectorAll('input[type=checkbox]'));
-  if (!zap) {
-    document.getElementById('teste-explica').textContent =
-      'Marque o que acontece na sua casa. Em seguida, baixe o guia de seletividade da Nutri Pâmela.';
-  }
-
-  function atualiza() {
-    var marcadas = caixas.filter(function (c) { return c.checked; });
-    var n = marcadas.length;
-    barra.style.width = (n / caixas.length * 100) + '%';
-    if (n === 0) resultado.textContent = 'Marque o que acontece na sua casa.';
-    else if (n < 3) resultado.innerHTML = '<b>' + n + ' de 5:</b> pode ser só uma fase, mas vale ficar de olho.';
-    else resultado.innerHTML = '<b>' + n + ' de 5:</b> vale uma conversa com uma nutricionista infantil.';
-
-    if (zap) {
-      var texto = 'Oi, Nutri! Fiz o teste no seu site.' +
-        (n ? ' Na minha casa:\n' + marcadas.map(function (c) { return '• ' + c.value; }).join('\n') : '') +
-        '\nQueria conversar sobre a alimentação do meu filho.';
-      botao.href = linkZap(texto); botao.target = '_blank'; botao.rel = 'noopener';
-      botao.textContent = 'Mandar minhas respostas no WhatsApp';
-    }
-  }
-  quiz.addEventListener('change', atualiza);
-  quiz.addEventListener('submit', function (e) { e.preventDefault(); });
-  atualiza();
-
   // Como funciona: o detalhe de cada passo abre no "Leia mais"
   document.querySelectorAll('.cb .mais').forEach(function (mais) {
     var b = document.createElement('button');
