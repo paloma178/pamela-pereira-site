@@ -188,6 +188,12 @@ ul,ol{list-style:none;margin:0;padding:0}
 .foot{padding:18px 40px;font-size:12px;color:#8A8273;display:flex;justify-content:space-between;gap:12px;max-width:900px;margin:0 auto;flex-wrap:wrap}
 .redes{display:flex;gap:14px}
 .redes a{color:#8A8273}
+.redes{align-items:center}
+.ig-icone{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}
+.so-icone{display:inline-flex;line-height:0}
+.so-icone .ig-icone{width:18px;height:18px}
+.so-icone:hover{color:var(--terracota)}
+.btn.com-icone{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 
 .zap-fixo{position:fixed;right:16px;bottom:16px;z-index:10;background:var(--terracota);color:#fff;border-radius:999px;padding:12px 18px;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 8px 20px -6px rgba(0,0,0,.35)}
 

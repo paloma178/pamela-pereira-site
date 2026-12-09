@@ -22,8 +22,9 @@
     }
   });
   if (cfg.instagram) {
-    var ig = document.querySelector('[data-instagram]');
-    ig.href = 'https://instagram.com/' + cfg.instagram.replace(/^@/, ''); ig.target = '_blank'; ig.rel = 'noopener'; ig.hidden = false;
+    document.querySelectorAll('[data-instagram]').forEach(function (ig) {
+      ig.href = 'https://www.instagram.com/' + cfg.instagram.replace(/^@/, '') + '/'; ig.target = '_blank'; ig.rel = 'noopener'; ig.hidden = false;
+    });
   }
   if (cfg.email) {
     var em = document.querySelector('[data-email]');

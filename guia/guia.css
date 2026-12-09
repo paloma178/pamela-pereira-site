@@ -135,6 +135,8 @@ input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--erro)}
 
 .rodape{text-align:center;padding:36px 20px 44px;font-size:.88rem;border-top:1px solid var(--menta);margin-top:24px}
 .rodape p{margin:0 0 .3em}
+.ig-link{display:inline-flex;align-items:center;gap:6px}
+.ig-link .ig-icone{width:1.15em;height:1.15em;flex:none}
 
 /* ---------- computador ---------- */
 @media (min-width:880px){
